@@ -1,0 +1,30 @@
+const bonusDamage = damage => damage * 3;
+
+console.log(bonusDamage(50));
+
+const critDamage = damage => damage * 2.5;
+
+console.log(critDamage(40));
+
+const healPlayer = hp => {
+    console.log("Healing Player...");
+    return hp + 30;
+}
+
+console.log(healPlayer(70));
+
+// re writing function
+
+const add = (a, b) => a + b;
+console.log(add(2, 3));
+
+// converting 3 classic funtions as arrow functions
+
+const square = x => x * x;
+console.log(square(5));
+
+const greet = name => "Hello, " + name;
+console.log(greet("Sergio"));
+
+const totalDamage = (base, bonus) => base + bonus;
+console.log(totalDamage(30, 20));
